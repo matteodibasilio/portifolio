@@ -1,0 +1,471 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+    --cor-primaria: #17313E;
+    --cor-secundaria: #F3E2D4;
+    --cor-terciaria: #C5B0CD;
+    --cor-hover: #415E72;
+
+    --fonte-primaria: 'Krona One', sans-serif;
+    --fonte-secundaria: "Montserrat", sans-serif;
+}
+
+* {
+margin:0;
+padding:0;
+
+}
+
+.cabecalho{
+    padding: 2% 0% 0% 15%;
+}
+
+.cabecalho__menu{
+    display: flex;
+    gap: 80px;
+}
+
+.cabecalho__menu__link{
+    font-family:var(--fonte-secundaria);
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--cor-terciaria);
+    text-decoration: none;
+}
+
+body {
+    box-sizing: border-box;
+    background-color: var(--cor-primaria);
+    color: var(--cor-secundaria);
+}
+
+.titulo-destaque {
+    color: var(--cor-terciaria);
+}
+
+.apresentacao {
+    padding:5% 15%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 80px;
+}
+
+.apresentacao__conteudo{
+
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.apresentacao__conteudo__titulo{
+    font-size: 1.5rem;
+    font-family: var(--fonte-primaria);
+}
+
+.apresentacao__conteudo__texto{
+    font-size: 1.25rem;
+    font-family: var(--fonte-secundaria);
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.apresentacao__links{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+
+.apresentacao__links__subtitulo{
+    font-family: var(--fonte-primaria);
+    font-weight: 400;
+    font-size: 1.25rem;
+}
+
+.apresentacao__links__navegacao{
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    width: 140px;
+    text-align: center;
+    border-radius: 8px;
+    font-size: 1.25rem;
+    padding: 21.5px;
+    text-decoration: none;
+    color: var(--cor-secundaria);
+    font-family: var(--fonte-secundaria);
+    font-weight: 600;
+    border: 1px solid var(--cor-secundaria);
+}
+
+.apresentacao__links__navegacao:hover{
+    
+    background-color: var(--cor-hover);
+}
+
+.apresentacao__imagem{
+    width: 40%;
+}
+.rodape{
+    padding: 24px;
+    color: var(--cor-primaria);
+    background-color: var(--cor-terciaria);
+    text-align: center;
+    font-family: var(--fonte-secundaria);
+    font-weight: 400;
+}
+
+@media (max-width: 1200px){
+    .cabecalho{
+        padding: 10%;
+    }
+    .cabecalho__menu{
+        justify-content: center;
+    }
+    .apresentacao {
+        flex-direction: column-reverse;
+        padding: 5%;
+    }
+    .apresentacao__conteudo{
+        width: auto;
+    }
+    .apresentacao__imagem{
+        width: 100%;
+        max-width: 350px;
+        height: 350px;
+        object-fit: contain;
+    }
+}
+/* =========================================
+   SEÇÃO DE PROJETOS & ESTUDOS DE CASO
+   ========================================= */
+
+.projects-section {
+    padding: 4% 15% 6% 15%;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.projects-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 1rem;
+    border-bottom: 1px solid rgba(197, 176, 205, 0.25);
+    padding-bottom: 1rem;
+}
+
+.projects-header h2 {
+    font-family: var(--fonte-primaria);
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: var(--cor-terciaria);
+}
+
+.projects-count {
+    font-family: var(--fonte-secundaria);
+    font-size: 0.95rem;
+    color: var(--cor-secundaria);
+    opacity: 0.85;
+}
+
+/* Barra de Filtros */
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.filter-btn {
+    background: transparent;
+    color: var(--cor-secundaria);
+    border: 1px solid var(--cor-terciaria);
+    border-radius: 8px;
+    padding: 0.6rem 1.2rem;
+    font-family: var(--fonte-secundaria);
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.filter-btn:hover {
+    background-color: var(--cor-hover);
+}
+
+.filter-btn.is-active {
+    background-color: var(--cor-terciaria);
+    color: var(--cor-primaria);
+}
+
+/* Grade de Cards */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.75rem;
+}
+
+/* Card Individual */
+.project-card {
+    background-color: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(243, 226, 212, 0.25);
+    border-radius: 12px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--cor-terciaria);
+    background-color: rgba(65, 94, 114, 0.25);
+}
+
+.project-card__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    font-family: var(--fonte-secundaria);
+    font-size: 0.8rem;
+}
+
+.project-card__category {
+    color: var(--cor-terciaria);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.project-card__status {
+    background-color: rgba(197, 176, 205, 0.15);
+    color: var(--cor-secundaria);
+    padding: 0.25rem 0.6rem;
+    border-radius: 999px;
+    font-weight: 500;
+}
+
+.project-card__title {
+    font-family: var(--fonte-primaria);
+    font-size: 1.15rem;
+    font-weight: 400;
+    color: var(--cor-secundaria);
+    line-height: 1.4;
+}
+
+.project-card__summary {
+    font-family: var(--fonte-secundaria);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--cor-secundaria);
+    opacity: 0.9;
+    flex-grow: 1;
+}
+
+/* Tags de Tecnologia */
+.project-card__tags,
+.modal-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    list-style: none;
+}
+
+.tech-tag {
+    font-family: var(--fonte-secundaria);
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.3rem 0.7rem;
+    border-radius: 6px;
+    background-color: var(--cor-hover);
+    color: var(--cor-secundaria);
+}
+
+/* Rodapé e Botão do Card */
+.project-card__footer {
+    margin-top: 0.5rem;
+}
+
+.btn-case-study {
+    width: 100%;
+    padding: 0.85rem 1rem;
+    background: transparent;
+    color: var(--cor-secundaria);
+    border: 1px solid var(--cor-secundaria);
+    border-radius: 8px;
+    font-family: var(--fonte-secundaria);
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-case-study:hover {
+    background-color: var(--cor-terciaria);
+    border-color: var(--cor-terciaria);
+    color: var(--cor-primaria);
+}
+
+/* =========================================
+   MODAL DE ESTUDO DE CASO
+   ========================================= */
+
+.project-modal {
+    margin: auto;
+    border: 1px solid var(--cor-terciaria);
+    border-radius: 12px;
+    padding: 0;
+    max-width: 680px;
+    width: 92%;
+    background-color: var(--cor-primaria);
+    color: var(--cor-secundaria);
+    box-shadow: 0 24px 48px rgba(0, 0, 0, 0.5);
+}
+
+.project-modal::backdrop {
+    background: rgba(10, 20, 28, 0.75);
+    backdrop-filter: blur(4px);
+}
+
+.project-modal[open] {
+    animation: modalFadeIn 0.22s ease-out;
+}
+
+@keyframes modalFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px) scale(0.98);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.modal-container {
+    position: relative;
+    padding: 2rem;
+    font-family: var(--fonte-secundaria);
+}
+
+.modal-close {
+    position: absolute;
+    top: 1.25rem;
+    right: 1.25rem;
+    background: transparent;
+    border: none;
+    font-size: 1.75rem;
+    line-height: 1;
+    cursor: pointer;
+    color: var(--cor-terciaria);
+    transition: transform 0.15s ease;
+}
+
+.modal-close:hover {
+    transform: scale(1.15);
+}
+
+.modal-header {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+    padding-right: 2rem;
+}
+
+.modal-badge {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--cor-terciaria);
+    text-transform: uppercase;
+}
+
+.modal-header h2 {
+    font-family: var(--fonte-primaria);
+    font-size: 1.4rem;
+    font-weight: 400;
+    color: var(--cor-secundaria);
+}
+
+.modal-section {
+    margin-bottom: 1.25rem;
+}
+
+.modal-section h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--cor-terciaria);
+    margin-bottom: 0.4rem;
+}
+
+.modal-section p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.modal-highlights {
+    padding-left: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.modal-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 1.75rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid rgba(197, 176, 205, 0.25);
+}
+
+.btn-primary,
+.btn-secondary {
+    padding: 0.8rem 1.4rem;
+    border-radius: 8px;
+    font-family: var(--fonte-secundaria);
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-primary {
+    background-color: var(--cor-terciaria);
+    color: var(--cor-primaria);
+    border: 1px solid var(--cor-terciaria);
+}
+
+.btn-primary:hover {
+    background-color: var(--cor-secundaria);
+    border-color: var(--cor-secundaria);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--cor-secundaria);
+    border: 1px solid var(--cor-secundaria);
+}
+
+.btn-secondary:hover {
+    background-color: var(--cor-hover);
+}
+
+/* Responsividade Mobile */
+@media (max-width: 1200px) {
+    .projects-section {
+        padding: 8% 5%;
+    }
+}

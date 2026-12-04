@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfólio</title>
-    <link rel="Stylesheet" href="./styles/style.css">
+    <link rel="Stylesheet" href="./css/style.css">
 </head>
 <body>
     <header class="cabecalho">
@@ -25,13 +25,34 @@
             <a class="apresentacao__links__navegacao" href="https://github.com/matteodibasilio">Github
             <img src="./assets/github.png">
             </a>
-            <a class="apresentacao__links__navegacao" href="www.linkedin.com/in/matteo-dibasilio">Linkedin
+            <a class="apresentacao__links__navegacao" href="www.linkedin.com/in/teodibasilio">Linkedin
             <img src="./assets/linkedin.png">
             </a>
         </div>
     </section>
     <img class="apresentacao__imagem" src="./assets/Foto de Perfil.png" alt="foto de perfil"> 
     </main>
+        <section id="projetos" class="projects-section">
+    <div class="projects-header">
+        <h2>Projetos & Estudos de Caso</h2>
+        <p id="projects-count" class="projects-count" aria-live="polite"></p>
+    </div>
+
+    <div id="filter-bar" class="filter-bar" role="group" aria-label="Filtrar projetos por categoria"></div>
+
+    <div id="projects-grid" class="projects-grid"></div>
+    </section>
+
+    <dialog id="project-modal" class="project-modal" aria-labelledby="modal-title">
+    <div class="modal-container">
+        <button type="button" id="close-modal-btn" class="modal-close" aria-label="Fechar estudo de caso">
+        &times;
+        </button>
+        <div id="modal-body"></div>
+    </div>
+    </dialog>
+
+    <script type="module" src="./js/main.js"></script>
     <footer class="rodape">
         <p>Desenvolvido por Matteo Di Basilio.</p>
     </footer>
