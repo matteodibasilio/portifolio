@@ -62,5 +62,4 @@ export const projectsData = [
     repoUrl: "https://github.com/matteodibasilio/alice-atelier",
     liveUrl: "https://matteodibasilio.github.io/alice-atelier/"
   },
-
 ];
