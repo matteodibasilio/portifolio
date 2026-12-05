@@ -1,7 +1,7 @@
 export const projectsData = [
   {
-    id: "atraves-do-prismo",
-    title: "Através do Prismo",
+    id: "enkiridium",
+    title: "Enkiridium",
     category: "Cartografia & Full-Stack",
     year: "2026",
     status: "Em expansão",
@@ -17,7 +17,7 @@ export const projectsData = [
       "Grid editorial responsivo focado em leitura longa e hierarquia tipográfica.",
       "Arquitetura preparada para upload e parse de documentos .docx no back-end."
     ],
-    repoUrl: "https://github.com/matteodibasilio/atravesdoprismo",
+    repoUrl: "https://enkiridium.com",
     liveUrl: "https://matteodibasilio.github.io/portifolio/"
   },
   {
