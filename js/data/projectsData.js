@@ -60,6 +60,6 @@ export const projectsData = [
       "Design centrado na valorização visual do trabalho manual."
     ],
     repoUrl: "https://github.com/matteodibasilio/alice-atelier",
-    liveUrl: "https://matteodibasilio.github.io/alice-atelier/"
+    liveUrl: "https://aliceatelier.vercel.app/"
   },
 ];
