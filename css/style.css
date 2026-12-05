@@ -533,3 +533,205 @@ body {
     opacity: 1;
     transform: translateY(0);
 }
+
+
+
+/* 1. Evita que paddings e bordas estourem 100% da largura no mobile 
+--cor-primaria: #17313E;
+    --cor-secundaria: #F3E2D4;
+    --cor-terciaria: #C5B0CD;
+    --cor-hover: #415E72;
+    --cor-card: rgba(255, 255, 255, 0.04); */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+img,
+svg,
+canvas {
+  max-width: 100%;
+  height: auto;
+}
+
+/* 2. Permite que cabeçalho e navegação quebrem linha no celular */
+header,
+header nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  max-width: 100%;
+}
+
+/* 3. Barra de filtros responsiva (quebra botões em múltiplas linhas no mobile) */
+/* Barra de filtros */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.filter-btn {
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--cor-terciaria);
+  border-radius: 999px;
+  background-color: var(--cor-card);
+  color: var(--cor-secundaria);
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.filter-btn:hover {
+  background-color: var(--cor-hover);
+}
+
+.filter-btn.is-active {
+  background-color: var(--cor-terciaria);
+  color: var(--cor-primaria);
+  font-weight: 600;
+}
+
+/* Grade e Cards de Projeto */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+  gap: 1.25rem;
+  width: 100%;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.25rem;
+  border-radius: 10px;
+  background-color: var(--cor-card);
+  color: var(--cor-secundaria);
+  border: 1px solid var(--cor-hover);
+  overflow-wrap: break-word;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.project-card:hover {
+  border-color: var(--cor-terciaria);
+}
+
+.project-card__category,
+.modal-badge {
+  color: var(--cor-terciaria);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.project-card__tags,
+.modal-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.tech-tag {
+  padding: 0.2rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  background-color: var(--cor-hover);
+  color: var(--cor-secundaria);
+}
+
+.btn-case-study {
+  margin-top: auto;
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--cor-terciaria);
+  border-radius: 8px;
+  background-color: transparent;
+  color: var(--cor-terciaria);
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.btn-case-study:hover {
+  background-color: var(--cor-terciaria);
+  color: var(--cor-primaria);
+}
+
+/* Modal (<dialog>) — usa --cor-primaria sólida para não ficar transparente sobre a página */
+.project-modal {
+  border: 1px solid var(--cor-terciaria);
+  border-radius: 12px;
+  padding: 0;
+  max-width: 680px;
+  width: 92%;
+  background-color: var(--cor-primaria);
+  color: var(--cor-secundaria);
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.45);
+}
+
+.project-modal::backdrop {
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(4px);
+}
+
+.modal-container {
+  position: relative;
+  padding: 2rem;
+}
+
+.modal-close {
+  position: absolute;
+  top: 1rem;
+  right: 1.25rem;
+  background: transparent;
+  border: none;
+  font-size: 1.75rem;
+  line-height: 1;
+  cursor: pointer;
+  color: var(--cor-terciaria);
+}
+
+.modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.btn-primary {
+  padding: 0.6rem 1.1rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  background-color: var(--cor-terciaria);
+  color: var(--cor-primaria);
+}
+
+.btn-secondary {
+  padding: 0.6rem 1.1rem;
+  border-radius: 8px;
+  text-decoration: none;
+  border: 1px solid var(--cor-terciaria);
+  color: var(--cor-secundaria);
+}
+
+@media (max-width: 600px) {
+  .project-modal {
+    width: 95%;
+    max-height: 90dvh;
+    overflow-y: auto;
+  }
+
+  .modal-container {
+    padding: 1.25rem;
+  }
+}
