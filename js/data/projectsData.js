@@ -18,7 +18,7 @@ export const projectsData = [
       "Arquitetura preparada para upload e parse de documentos .docx no back-end."
     ],
     repoUrl: "https://enkiridium.com",
-    liveUrl: "https://matteodibasilio.github.io/portifolio/"
+    liveUrl: "https://enkiridium.com"
   },
   {
     id: "bentos-apicultura",
