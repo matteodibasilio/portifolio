@@ -1,25 +1,48 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
-:root{
+:root,
+[data-theme="dark"] {
     --cor-primaria: #17313E;
     --cor-secundaria: #F3E2D4;
     --cor-terciaria: #C5B0CD;
     --cor-hover: #415E72;
+    --cor-card: rgba(255, 255, 255, 0.04);
 
     --fonte-primaria: 'Krona One', sans-serif;
     --fonte-secundaria: "Montserrat", sans-serif;
+    color-scheme: dark;
 }
 
-* {
-margin:0;
-padding:0;
-
+[data-theme="light"] {
+    --cor-primaria: #F8FAFC;
+    --cor-secundaria: #17313E;
+    --cor-terciaria: #415E72;
+    --cor-hover: #E2E8F0;
+    --cor-card: #FFFFFF;
+    color-scheme: light;
 }
 
-.cabecalho{
-    padding: 2% 0% 0% 15%;
+html {
+    scroll-behavior: smooth;
 }
+
+body {
+    box-sizing: border-box;
+    background-color: var(--cor-primaria);
+    color: var(--cor-secundaria);
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.cabecalho {
+    padding: 2% 15% 0% 15%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
 
 .cabecalho__menu{
     display: flex;
@@ -468,4 +491,45 @@ body {
     .projects-section {
         padding: 8% 5%;
     }
+}
+
+/* Botão de Tema */
+.theme-toggle {
+    background: transparent;
+    color: var(--cor-secundaria);
+    border: 1px solid var(--cor-terciaria);
+    border-radius: 8px;
+    padding: 0.55rem 1.1rem;
+    font-family: var(--fonte-secundaria);
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.theme-toggle:hover {
+    background-color: var(--cor-hover);
+}
+
+/* Link ativo no Scroll Spy */
+.nav-link {
+    border-bottom: 2px solid transparent;
+    padding-bottom: 4px;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.nav-link.is-active {
+    border-bottom-color: var(--cor-terciaria);
+}
+
+/* Animação de entrada (IntersectionObserver) */
+[data-reveal] {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+
+[data-reveal].is-revealed {
+    opacity: 1;
+    transform: translateY(0);
 }
